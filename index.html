@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grid Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎮 Grid Game</h1>
+
+<div class="controls">
+  Rows: <input type="number" id="rows" value="10" min="10">
+  Cols: <input type="number" id="cols" value="10" min="10">
+  <button onclick="startGame()">Start Game</button>
+</div>
+
+<div class="info">
+  ❤️ Lives: <span id="lives">5</span>
+  ⭐ Score: <span id="score">0</span>
+  ⏱ Time: <span id="time">30</span>
+</div>
+
+<div id="grid"></div>
+
+<h2 id="result"></h2>
+
+<script src="script.js"></script>
+</body>
+</html>
